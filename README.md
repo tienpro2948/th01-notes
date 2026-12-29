@@ -1,5 +1,7 @@
 # TH01 — Ứng dụng ghi chú (React Native + Expo)
 
+https://snack.expo.dev/@tienprosieucap/th01-notes
+
 Bài tập TH01: xây dựng ứng dụng ghi chú trên React Native (Expo), có lưu dữ liệu cục bộ bằng AsyncStorage và điều hướng bằng React Navigation.
 
 ## Chức năng
